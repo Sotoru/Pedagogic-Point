@@ -52,7 +52,7 @@
     "@storybook/addon-mcp": "^10.6.5",
     "@storybook/addon-vitest": "^10.6.5",
     "@storybook/nextjs-vite": "^10.6.5",
-    "@types/node": "^24",
+    "@types/node": "^26",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@types/sanitize-html": "^2.16.2",
